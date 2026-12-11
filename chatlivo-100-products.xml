@@ -1,0 +1,2703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products catalog_name="Chatlivo 100 Product RAG Test Catalogue" product_count="100" currency="INR">
+  <product>
+    <product_id>RAG100-001</product_id>
+    <title>Eco Cork Yoga Mat</title>
+    <description>Natural cork yoga mat with a non-slip base for yoga and floor exercises.</description>
+    <url/>
+    <price>1799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1949</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Fitness Equipment &gt; Yoga &amp; Pilates</category>
+    <tags>sports-outdoors,fitness-equipment,yoga-pilates,cork</tags>
+    <sku>SKU-RAG-0001</sku>
+    <barcode>8907000000001</barcode>
+    <variant_id>RAG100-001-STD</variant_id>
+    <color>Red</color>
+    <size>M</size>
+    <material>Cork</material>
+    <gender>unisex</gender>
+    <popularity>3339</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-002</product_id>
+    <title>Pilates Resistance Ring</title>
+    <description>Lightweight resistance ring designed for controlled Pilates workouts.</description>
+    <url/>
+    <price>399</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>899</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Fitness Equipment &gt; Yoga &amp; Pilates</category>
+    <tags>sports-outdoors,fitness-equipment,yoga-pilates,fiberglass</tags>
+    <sku>SKU-RAG-0002</sku>
+    <barcode>8907000000002</barcode>
+    <variant_id>RAG100-002-STD</variant_id>
+    <color>Grey</color>
+    <size>L</size>
+    <material>Fiberglass</material>
+    <gender>unisex</gender>
+    <popularity>4988</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-003</product_id>
+    <title>Yoga Block Pair</title>
+    <description>Supportive foam yoga blocks for balance, alignment and stretching.</description>
+    <url/>
+    <price>1799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1949</compare_at_price>
+    <stock_quantity>60</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Fitness Equipment &gt; Yoga &amp; Pilates</category>
+    <tags>sports-outdoors,fitness-equipment,yoga-pilates,eva-foam</tags>
+    <sku>SKU-RAG-0003</sku>
+    <barcode>8907000000003</barcode>
+    <variant_id>RAG100-003-STD</variant_id>
+    <color>White</color>
+    <size>S</size>
+    <material>EVA Foam</material>
+    <gender>unisex</gender>
+    <popularity>4101</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-004</product_id>
+    <title>Foldable Exercise Mat</title>
+    <description>Thick foldable exercise mat for stretching, core workouts and home training.</description>
+    <url/>
+    <price>399</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>799</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Fitness Equipment &gt; Yoga &amp; Pilates</category>
+    <tags>sports-outdoors,fitness-equipment,yoga-pilates,nbr-foam</tags>
+    <sku>SKU-RAG-0004</sku>
+    <barcode>8907000000004</barcode>
+    <variant_id>RAG100-004-STD</variant_id>
+    <color>Blue</color>
+    <size>M</size>
+    <material>NBR Foam</material>
+    <gender>unisex</gender>
+    <popularity>2212</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-005</product_id>
+    <title>Adjustable Dumbbell Set</title>
+    <description>Compact adjustable dumbbell set for strength training at home.</description>
+    <url/>
+    <price>799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>899</compare_at_price>
+    <stock_quantity>10</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Fitness Equipment &gt; Strength Training</category>
+    <tags>sports-outdoors,fitness-equipment,strength-training,cast-iron</tags>
+    <sku>SKU-RAG-0005</sku>
+    <barcode>8907000000005</barcode>
+    <variant_id>RAG100-005-STD</variant_id>
+    <color>Red</color>
+    <size>M</size>
+    <material>Cast Iron</material>
+    <gender>unisex</gender>
+    <popularity>1475</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-006</product_id>
+    <title>Neoprene Kettlebell</title>
+    <description>Durable kettlebell with a comfortable grip for strength workouts.</description>
+    <url/>
+    <price>499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>899</compare_at_price>
+    <stock_quantity>30</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Fitness Equipment &gt; Strength Training</category>
+    <tags>sports-outdoors,fitness-equipment,strength-training,iron</tags>
+    <sku>SKU-RAG-0006</sku>
+    <barcode>8907000000006</barcode>
+    <variant_id>RAG100-006-STD</variant_id>
+    <color>Green</color>
+    <size>M</size>
+    <material>Iron</material>
+    <gender>unisex</gender>
+    <popularity>4047</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-007</product_id>
+    <title>Doorway Pull-Up Bar</title>
+    <description>Space-saving doorway bar for pull-ups and upper-body training.</description>
+    <url/>
+    <price>999</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1249</compare_at_price>
+    <stock_quantity>12</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Fitness Equipment &gt; Strength Training</category>
+    <tags>sports-outdoors,fitness-equipment,strength-training,steel</tags>
+    <sku>SKU-RAG-0007</sku>
+    <barcode>8907000000007</barcode>
+    <variant_id>RAG100-007-STD</variant_id>
+    <color>Navy</color>
+    <size>S</size>
+    <material>Steel</material>
+    <gender>unisex</gender>
+    <popularity>3349</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-008</product_id>
+    <title>Compact Camping Lantern</title>
+    <description>Rechargeable camping lantern with adjustable brightness for outdoor trips.</description>
+    <url/>
+    <price>299</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>599</compare_at_price>
+    <stock_quantity>7</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Outdoor Recreation &gt; Camping Gear</category>
+    <tags>sports-outdoors,outdoor-recreation,camping-gear,abs</tags>
+    <sku>SKU-RAG-0008</sku>
+    <barcode>8907000000008</barcode>
+    <variant_id>RAG100-008-STD</variant_id>
+    <color>Navy</color>
+    <size>S</size>
+    <material>ABS</material>
+    <gender>unisex</gender>
+    <popularity>2005</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-009</product_id>
+    <title>Three-Person Camping Tent</title>
+    <description>Weather-resistant three-person tent for weekend camping.</description>
+    <url/>
+    <price>899</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1399</compare_at_price>
+    <stock_quantity>7</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Outdoor Recreation &gt; Camping Gear</category>
+    <tags>sports-outdoors,outdoor-recreation,camping-gear,polyester</tags>
+    <sku>SKU-RAG-0009</sku>
+    <barcode>8907000000009</barcode>
+    <variant_id>RAG100-009-STD</variant_id>
+    <color>Blue</color>
+    <size>M</size>
+    <material>Polyester</material>
+    <gender>unisex</gender>
+    <popularity>2948</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-010</product_id>
+    <title>Lightweight Sleeping Bag</title>
+    <description>Lightweight sleeping bag designed for comfortable outdoor overnight stays.</description>
+    <url/>
+    <price>199</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>349</compare_at_price>
+    <stock_quantity>30</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Outdoor Recreation &gt; Camping Gear</category>
+    <tags>sports-outdoors,outdoor-recreation,camping-gear,polyester</tags>
+    <sku>SKU-RAG-0010</sku>
+    <barcode>8907000000010</barcode>
+    <variant_id>RAG100-010-STD</variant_id>
+    <color>Natural</color>
+    <size>L</size>
+    <material>Polyester</material>
+    <gender>unisex</gender>
+    <popularity>2577</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-011</product_id>
+    <title>Trekking Pole Pair</title>
+    <description>Adjustable trekking poles that provide support on walking and hiking trails.</description>
+    <url/>
+    <price>899</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1149</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Outdoor Recreation &gt; Hiking Accessories</category>
+    <tags>sports-outdoors,outdoor-recreation,hiking-accessories,aluminium</tags>
+    <sku>SKU-RAG-0011</sku>
+    <barcode>8907000000011</barcode>
+    <variant_id>RAG100-011-STD</variant_id>
+    <color>Grey</color>
+    <size>L</size>
+    <material>Aluminium</material>
+    <gender>unisex</gender>
+    <popularity>1303</popularity>
+    <featured>yes</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-012</product_id>
+    <title>Hydration Hiking Backpack</title>
+    <description>Lightweight hiking backpack with a hydration sleeve and storage pockets.</description>
+    <url/>
+    <price>2999</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>3099</compare_at_price>
+    <stock_quantity>30</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Outdoor Recreation &gt; Hiking Accessories</category>
+    <tags>sports-outdoors,outdoor-recreation,hiking-accessories,nylon</tags>
+    <sku>SKU-RAG-0012</sku>
+    <barcode>8907000000012</barcode>
+    <variant_id>RAG100-012-STD</variant_id>
+    <color>Green</color>
+    <size>One Size</size>
+    <material>Nylon</material>
+    <gender>unisex</gender>
+    <popularity>2350</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-013</product_id>
+    <title>Compact Trail First Aid Kit</title>
+    <description>Portable first aid kit with essential supplies for day hikes.</description>
+    <url/>
+    <price>699</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>949</compare_at_price>
+    <stock_quantity>60</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Outdoor Recreation &gt; Hiking Accessories</category>
+    <tags>sports-outdoors,outdoor-recreation,hiking-accessories,nylon</tags>
+    <sku>SKU-RAG-0013</sku>
+    <barcode>8907000000013</barcode>
+    <variant_id>RAG100-013-STD</variant_id>
+    <color>Grey</color>
+    <size>M</size>
+    <material>Nylon</material>
+    <gender>unisex</gender>
+    <popularity>2049</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-014</product_id>
+    <title>Graphite Tennis Racket</title>
+    <description>Balanced graphite tennis racket for recreational and club-level play.</description>
+    <url/>
+    <price>1999</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>2099</compare_at_price>
+    <stock_quantity>4</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Sports Gear &gt; Racket Sports</category>
+    <tags>sports-outdoors,sports-gear,racket-sports,graphite</tags>
+    <sku>SKU-RAG-0014</sku>
+    <barcode>8907000000014</barcode>
+    <variant_id>RAG100-014-STD</variant_id>
+    <color>Orange</color>
+    <size>L</size>
+    <material>Graphite</material>
+    <gender>unisex</gender>
+    <popularity>3307</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-015</product_id>
+    <title>Carbon Badminton Racket</title>
+    <description>Lightweight badminton racket designed for quick handling and control.</description>
+    <url/>
+    <price>499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>899</compare_at_price>
+    <stock_quantity>10</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Sports Gear &gt; Racket Sports</category>
+    <tags>sports-outdoors,sports-gear,racket-sports,carbon-fibre</tags>
+    <sku>SKU-RAG-0015</sku>
+    <barcode>8907000000015</barcode>
+    <variant_id>RAG100-015-STD</variant_id>
+    <color>Black</color>
+    <size>S</size>
+    <material>Carbon Fibre</material>
+    <gender>unisex</gender>
+    <popularity>4356</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-016</product_id>
+    <title>Table Tennis Paddle Set</title>
+    <description>Two-player table tennis paddle set with practice balls.</description>
+    <url/>
+    <price>599</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>899</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Sports Gear &gt; Racket Sports</category>
+    <tags>sports-outdoors,sports-gear,racket-sports,wood</tags>
+    <sku>SKU-RAG-0016</sku>
+    <barcode>8907000000016</barcode>
+    <variant_id>RAG100-016-STD</variant_id>
+    <color>White</color>
+    <size>L</size>
+    <material>Wood</material>
+    <gender>unisex</gender>
+    <popularity>2116</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-017</product_id>
+    <title>Training Football</title>
+    <description>Durable training football suitable for practice sessions and casual matches.</description>
+    <url/>
+    <price>1299</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1699</compare_at_price>
+    <stock_quantity>10</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Sports Gear &gt; Team Sports</category>
+    <tags>sports-outdoors,sports-gear,team-sports,synthetic-leather</tags>
+    <sku>SKU-RAG-0017</sku>
+    <barcode>8907000000017</barcode>
+    <variant_id>RAG100-017-STD</variant_id>
+    <color>Red</color>
+    <size>M</size>
+    <material>Synthetic Leather</material>
+    <gender>unisex</gender>
+    <popularity>714</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-018</product_id>
+    <title>Volleyball Match Ball</title>
+    <description>Soft-touch volleyball for recreational games and team practice.</description>
+    <url/>
+    <price>2999</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>3249</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Sports Gear &gt; Team Sports</category>
+    <tags>sports-outdoors,sports-gear,team-sports,synthetic-leather</tags>
+    <sku>SKU-RAG-0018</sku>
+    <barcode>8907000000018</barcode>
+    <variant_id>RAG100-018-STD</variant_id>
+    <color>Red</color>
+    <size>L</size>
+    <material>Synthetic Leather</material>
+    <gender>unisex</gender>
+    <popularity>675</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-019</product_id>
+    <title>Basketball Outdoor Grip</title>
+    <description>Outdoor basketball with a textured surface for reliable grip.</description>
+    <url/>
+    <price>1199</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1499</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Sports Gear &gt; Team Sports</category>
+    <tags>sports-outdoors,sports-gear,team-sports,rubber</tags>
+    <sku>SKU-RAG-0019</sku>
+    <barcode>8907000000019</barcode>
+    <variant_id>RAG100-019-STD</variant_id>
+    <color>Orange</color>
+    <size>M</size>
+    <material>Rubber</material>
+    <gender>unisex</gender>
+    <popularity>4047</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-020</product_id>
+    <title>Practice Cricket Stumps Set</title>
+    <description>Portable cricket stumps set for backyard and training use.</description>
+    <url/>
+    <price>499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>649</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>TrailForge</brand>
+    <category>Sports &amp; Outdoors &gt; Sports Gear &gt; Team Sports</category>
+    <tags>sports-outdoors,sports-gear,team-sports,plastic</tags>
+    <sku>SKU-RAG-0020</sku>
+    <barcode>8907000000020</barcode>
+    <variant_id>RAG100-020-STD</variant_id>
+    <color>Grey</color>
+    <size>One Size</size>
+    <material>Plastic</material>
+    <gender>unisex</gender>
+    <popularity>521</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-021</product_id>
+    <title>Gentle Daily Face Cleanser</title>
+    <description>Mild daily face cleanser formulated to remove surface dirt and excess oil.</description>
+    <url/>
+    <price>1999</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>2399</compare_at_price>
+    <stock_quantity>10</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Skin Care &gt; Cleansers</category>
+    <tags>beauty-personal-care,skin-care,cleansers,aloe-vera</tags>
+    <sku>SKU-RAG-0021</sku>
+    <barcode>8907000000021</barcode>
+    <variant_id>RAG100-021-STD</variant_id>
+    <color>Red</color>
+    <size>One Size</size>
+    <material>Aloe Vera</material>
+    <gender>unisex</gender>
+    <popularity>467</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-022</product_id>
+    <title>Foaming Face Wash</title>
+    <description>Foaming face wash for a refreshing daily cleansing routine.</description>
+    <url/>
+    <price>3499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>3649</compare_at_price>
+    <stock_quantity>18</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Skin Care &gt; Cleansers</category>
+    <tags>beauty-personal-care,skin-care,cleansers,glycerin</tags>
+    <sku>SKU-RAG-0022</sku>
+    <barcode>8907000000022</barcode>
+    <variant_id>RAG100-022-STD</variant_id>
+    <color>Natural</color>
+    <size>L</size>
+    <material>Glycerin</material>
+    <gender>unisex</gender>
+    <popularity>2003</popularity>
+    <featured>yes</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-023</product_id>
+    <title>Micellar Cleansing Water</title>
+    <description>Micellar cleansing water that helps remove makeup and everyday impurities.</description>
+    <url/>
+    <price>199</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>399</compare_at_price>
+    <stock_quantity>2</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Skin Care &gt; Cleansers</category>
+    <tags>beauty-personal-care,skin-care,cleansers,micellar-water</tags>
+    <sku>SKU-RAG-0023</sku>
+    <barcode>8907000000023</barcode>
+    <variant_id>RAG100-023-STD</variant_id>
+    <color>White</color>
+    <size>One Size</size>
+    <material>Micellar Water</material>
+    <gender>unisex</gender>
+    <popularity>1146</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-024</product_id>
+    <title>Creamy Hydrating Cleanser</title>
+    <description>Cream-based cleanser for a comfortable, non-stripping cleansing routine.</description>
+    <url/>
+    <price>1799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>2299</compare_at_price>
+    <stock_quantity>7</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Skin Care &gt; Cleansers</category>
+    <tags>beauty-personal-care,skin-care,cleansers,ceramides</tags>
+    <sku>SKU-RAG-0024</sku>
+    <barcode>8907000000024</barcode>
+    <variant_id>RAG100-024-STD</variant_id>
+    <color>Black</color>
+    <size>One Size</size>
+    <material>Ceramides</material>
+    <gender>unisex</gender>
+    <popularity>1846</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-025</product_id>
+    <title>Daily Hydration Face Lotion</title>
+    <description>Lightweight face lotion for everyday hydration.</description>
+    <url/>
+    <price>2499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>2899</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Skin Care &gt; Moisturisers</category>
+    <tags>beauty-personal-care,skin-care,moisturisers,hyaluronic-acid</tags>
+    <sku>SKU-RAG-0025</sku>
+    <barcode>8907000000025</barcode>
+    <variant_id>RAG100-025-STD</variant_id>
+    <color>Navy</color>
+    <size>S</size>
+    <material>Hyaluronic Acid</material>
+    <gender>unisex</gender>
+    <popularity>2098</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-026</product_id>
+    <title>Shea Butter Body Cream</title>
+    <description>Rich body cream with shea butter for moisturising dry skin.</description>
+    <url/>
+    <price>449</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>649</compare_at_price>
+    <stock_quantity>2</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Skin Care &gt; Moisturisers</category>
+    <tags>beauty-personal-care,skin-care,moisturisers,shea-butter</tags>
+    <sku>SKU-RAG-0026</sku>
+    <barcode>8907000000026</barcode>
+    <variant_id>RAG100-026-STD</variant_id>
+    <color>Green</color>
+    <size>L</size>
+    <material>Shea Butter</material>
+    <gender>unisex</gender>
+    <popularity>4065</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-027</product_id>
+    <title>Oil-Free Gel Moisturiser</title>
+    <description>Fast-absorbing gel moisturiser with a lightweight feel.</description>
+    <url/>
+    <price>349</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>749</compare_at_price>
+    <stock_quantity>10</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Skin Care &gt; Moisturisers</category>
+    <tags>beauty-personal-care,skin-care,moisturisers,aloe-vera</tags>
+    <sku>SKU-RAG-0027</sku>
+    <barcode>8907000000027</barcode>
+    <variant_id>RAG100-027-STD</variant_id>
+    <color>Natural</color>
+    <size>S</size>
+    <material>Aloe Vera</material>
+    <gender>unisex</gender>
+    <popularity>1189</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-028</product_id>
+    <title>Daily Balance Shampoo</title>
+    <description>Everyday shampoo designed to cleanse hair and scalp gently.</description>
+    <url/>
+    <price>799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1199</compare_at_price>
+    <stock_quantity>30</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Hair Care &gt; Shampoos</category>
+    <tags>beauty-personal-care,hair-care,shampoos,plant-extracts</tags>
+    <sku>SKU-RAG-0028</sku>
+    <barcode>8907000000028</barcode>
+    <variant_id>RAG100-028-STD</variant_id>
+    <color>Orange</color>
+    <size>One Size</size>
+    <material>Plant Extracts</material>
+    <gender>unisex</gender>
+    <popularity>4758</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-029</product_id>
+    <title>Nourishing Argan Shampoo</title>
+    <description>Nourishing shampoo with argan oil for soft-feeling hair.</description>
+    <url/>
+    <price>249</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>649</compare_at_price>
+    <stock_quantity>18</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Hair Care &gt; Shampoos</category>
+    <tags>beauty-personal-care,hair-care,shampoos,argan-oil</tags>
+    <sku>SKU-RAG-0029</sku>
+    <barcode>8907000000029</barcode>
+    <variant_id>RAG100-029-STD</variant_id>
+    <color>Brown</color>
+    <size>L</size>
+    <material>Argan Oil</material>
+    <gender>unisex</gender>
+    <popularity>2043</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-030</product_id>
+    <title>Herbal Scalp Care Shampoo</title>
+    <description>Herbal shampoo for a refreshed and clean scalp feel.</description>
+    <url/>
+    <price>799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1299</compare_at_price>
+    <stock_quantity>30</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Hair Care &gt; Shampoos</category>
+    <tags>beauty-personal-care,hair-care,shampoos,herbal-blend</tags>
+    <sku>SKU-RAG-0030</sku>
+    <barcode>8907000000030</barcode>
+    <variant_id>RAG100-030-STD</variant_id>
+    <color>Grey</color>
+    <size>One Size</size>
+    <material>Herbal Blend</material>
+    <gender>unisex</gender>
+    <popularity>2013</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-031</product_id>
+    <title>Smooth Finish Conditioner</title>
+    <description>Conditioner that helps detangle hair and improve manageability.</description>
+    <url/>
+    <price>2499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>2799</compare_at_price>
+    <stock_quantity>10</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Hair Care &gt; Conditioners</category>
+    <tags>beauty-personal-care,hair-care,conditioners,keratin</tags>
+    <sku>SKU-RAG-0031</sku>
+    <barcode>8907000000031</barcode>
+    <variant_id>RAG100-031-STD</variant_id>
+    <color>Blue</color>
+    <size>M</size>
+    <material>Keratin</material>
+    <gender>unisex</gender>
+    <popularity>2910</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-032</product_id>
+    <title>Coconut Milk Conditioner</title>
+    <description>Creamy conditioner with coconut milk for softer-feeling hair.</description>
+    <url/>
+    <price>249</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>749</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Hair Care &gt; Conditioners</category>
+    <tags>beauty-personal-care,hair-care,conditioners,coconut-milk</tags>
+    <sku>SKU-RAG-0032</sku>
+    <barcode>8907000000032</barcode>
+    <variant_id>RAG100-032-STD</variant_id>
+    <color>Natural</color>
+    <size>S</size>
+    <material>Coconut Milk</material>
+    <gender>unisex</gender>
+    <popularity>1607</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-033</product_id>
+    <title>Lightweight Daily Conditioner</title>
+    <description>Light conditioner for everyday use without a heavy finish.</description>
+    <url/>
+    <price>699</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1199</compare_at_price>
+    <stock_quantity>10</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Hair Care &gt; Conditioners</category>
+    <tags>beauty-personal-care,hair-care,conditioners,panthenol</tags>
+    <sku>SKU-RAG-0033</sku>
+    <barcode>8907000000033</barcode>
+    <variant_id>RAG100-033-STD</variant_id>
+    <color>Orange</color>
+    <size>One Size</size>
+    <material>Panthenol</material>
+    <gender>unisex</gender>
+    <popularity>80</popularity>
+    <featured>yes</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-034</product_id>
+    <title>Precision Beard Trimmer</title>
+    <description>Cordless beard trimmer with adjustable length settings for grooming.</description>
+    <url/>
+    <price>449</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>749</compare_at_price>
+    <stock_quantity>25</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Personal Grooming &gt; Shaving &amp; Beard Care</category>
+    <tags>beauty-personal-care,personal-grooming,shaving-beard-care,stainless-steel</tags>
+    <sku>SKU-RAG-0034</sku>
+    <barcode>8907000000034</barcode>
+    <variant_id>RAG100-034-STD</variant_id>
+    <color>Navy</color>
+    <size>S</size>
+    <material>Stainless Steel</material>
+    <gender>men</gender>
+    <popularity>2803</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-035</product_id>
+    <title>Beard Conditioning Oil</title>
+    <description>Lightweight beard oil for a softer and more manageable beard.</description>
+    <url/>
+    <price>349</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>749</compare_at_price>
+    <stock_quantity>2</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Personal Grooming &gt; Shaving &amp; Beard Care</category>
+    <tags>beauty-personal-care,personal-grooming,shaving-beard-care,jojoba-oil</tags>
+    <sku>SKU-RAG-0035</sku>
+    <barcode>8907000000035</barcode>
+    <variant_id>RAG100-035-STD</variant_id>
+    <color>Natural</color>
+    <size>L</size>
+    <material>Jojoba Oil</material>
+    <gender>men</gender>
+    <popularity>555</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-036</product_id>
+    <title>Sensitive Shave Gel</title>
+    <description>Smooth shave gel designed to support comfortable shaving.</description>
+    <url/>
+    <price>699</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1199</compare_at_price>
+    <stock_quantity>30</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Personal Grooming &gt; Shaving &amp; Beard Care</category>
+    <tags>beauty-personal-care,personal-grooming,shaving-beard-care,aloe-vera</tags>
+    <sku>SKU-RAG-0036</sku>
+    <barcode>8907000000036</barcode>
+    <variant_id>RAG100-036-STD</variant_id>
+    <color>Brown</color>
+    <size>One Size</size>
+    <material>Aloe Vera</material>
+    <gender>unisex</gender>
+    <popularity>3687</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-037</product_id>
+    <title>Safety Razor Starter Kit</title>
+    <description>Reusable safety razor starter kit with a protective storage case.</description>
+    <url/>
+    <price>349</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>499</compare_at_price>
+    <stock_quantity>12</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Personal Grooming &gt; Shaving &amp; Beard Care</category>
+    <tags>beauty-personal-care,personal-grooming,shaving-beard-care,metal</tags>
+    <sku>SKU-RAG-0037</sku>
+    <barcode>8907000000037</barcode>
+    <variant_id>RAG100-037-STD</variant_id>
+    <color>Green</color>
+    <size>M</size>
+    <material>Metal</material>
+    <gender>unisex</gender>
+    <popularity>818</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-038</product_id>
+    <title>Refreshing Body Wash</title>
+    <description>Refreshing body wash for an everyday bathing routine.</description>
+    <url/>
+    <price>599</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>749</compare_at_price>
+    <stock_quantity>7</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Personal Grooming &gt; Bath &amp; Body</category>
+    <tags>beauty-personal-care,personal-grooming,bath-body,glycerin</tags>
+    <sku>SKU-RAG-0038</sku>
+    <barcode>8907000000038</barcode>
+    <variant_id>RAG100-038-STD</variant_id>
+    <color>Green</color>
+    <size>M</size>
+    <material>Glycerin</material>
+    <gender>unisex</gender>
+    <popularity>4070</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-039</product_id>
+    <title>Exfoliating Body Scrub</title>
+    <description>Body scrub with exfoliating particles for a smoother-feeling finish.</description>
+    <url/>
+    <price>3499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>3749</compare_at_price>
+    <stock_quantity>12</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Personal Grooming &gt; Bath &amp; Body</category>
+    <tags>beauty-personal-care,personal-grooming,bath-body,walnut-shell</tags>
+    <sku>SKU-RAG-0039</sku>
+    <barcode>8907000000039</barcode>
+    <variant_id>RAG100-039-STD</variant_id>
+    <color>Red</color>
+    <size>S</size>
+    <material>Walnut Shell</material>
+    <gender>unisex</gender>
+    <popularity>2709</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-040</product_id>
+    <title>Moisturising Hand Cream</title>
+    <description>Quick-absorbing hand cream for everyday hand care.</description>
+    <url/>
+    <price>799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1099</compare_at_price>
+    <stock_quantity>25</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PureBloom</brand>
+    <category>Beauty &amp; Personal Care &gt; Personal Grooming &gt; Bath &amp; Body</category>
+    <tags>beauty-personal-care,personal-grooming,bath-body,shea-butter</tags>
+    <sku>SKU-RAG-0040</sku>
+    <barcode>8907000000040</barcode>
+    <variant_id>RAG100-040-STD</variant_id>
+    <color>Grey</color>
+    <size>S</size>
+    <material>Shea Butter</material>
+    <gender>unisex</gender>
+    <popularity>2463</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-041</product_id>
+    <title>Durable Rope Tug Toy</title>
+    <description>Braided rope tug toy for supervised interactive play with dogs.</description>
+    <url/>
+    <price>599</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>749</compare_at_price>
+    <stock_quantity>30</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Dog Supplies &gt; Dog Toys</category>
+    <tags>pet-supplies,dog-supplies,dog-toys,cotton-rope</tags>
+    <sku>SKU-RAG-0041</sku>
+    <barcode>8907000000041</barcode>
+    <variant_id>RAG100-041-STD</variant_id>
+    <color>Red</color>
+    <size>L</size>
+    <material>Cotton Rope</material>
+    <gender>unisex</gender>
+    <popularity>308</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-042</product_id>
+    <title>Rubber Treat Dispensing Toy</title>
+    <description>Durable rubber toy that can hold treats for engaging play.</description>
+    <url/>
+    <price>199</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>699</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Dog Supplies &gt; Dog Toys</category>
+    <tags>pet-supplies,dog-supplies,dog-toys,natural-rubber</tags>
+    <sku>SKU-RAG-0042</sku>
+    <barcode>8907000000042</barcode>
+    <variant_id>RAG100-042-STD</variant_id>
+    <color>Blue</color>
+    <size>S</size>
+    <material>Natural Rubber</material>
+    <gender>unisex</gender>
+    <popularity>367</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-043</product_id>
+    <title>Squeaky Plush Dog Toy</title>
+    <description>Soft plush toy with an integrated squeaker for supervised play.</description>
+    <url/>
+    <price>1199</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1449</compare_at_price>
+    <stock_quantity>7</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Dog Supplies &gt; Dog Toys</category>
+    <tags>pet-supplies,dog-supplies,dog-toys,polyester</tags>
+    <sku>SKU-RAG-0043</sku>
+    <barcode>8907000000043</barcode>
+    <variant_id>RAG100-043-STD</variant_id>
+    <color>White</color>
+    <size>M</size>
+    <material>Polyester</material>
+    <gender>unisex</gender>
+    <popularity>1538</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-044</product_id>
+    <title>Textured Chew Toy</title>
+    <description>Textured chew toy designed for everyday supervised enrichment.</description>
+    <url/>
+    <price>699</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1099</compare_at_price>
+    <stock_quantity>7</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Dog Supplies &gt; Dog Toys</category>
+    <tags>pet-supplies,dog-supplies,dog-toys,tpr</tags>
+    <sku>SKU-RAG-0044</sku>
+    <barcode>8907000000044</barcode>
+    <variant_id>RAG100-044-STD</variant_id>
+    <color>Brown</color>
+    <size>One Size</size>
+    <material>TPR</material>
+    <gender>unisex</gender>
+    <popularity>1757</popularity>
+    <featured>yes</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-045</product_id>
+    <title>Reflective Dog Leash</title>
+    <description>Reflective walking leash with a comfortable hand loop.</description>
+    <url/>
+    <price>449</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>749</compare_at_price>
+    <stock_quantity>18</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Dog Supplies &gt; Dog Walking</category>
+    <tags>pet-supplies,dog-supplies,dog-walking,nylon</tags>
+    <sku>SKU-RAG-0045</sku>
+    <barcode>8907000000045</barcode>
+    <variant_id>RAG100-045-STD</variant_id>
+    <color>Black</color>
+    <size>XL</size>
+    <material>Nylon</material>
+    <gender>unisex</gender>
+    <popularity>437</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-046</product_id>
+    <title>Padded Dog Harness</title>
+    <description>Adjustable padded harness designed for comfortable daily walks.</description>
+    <url/>
+    <price>299</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>599</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Dog Supplies &gt; Dog Walking</category>
+    <tags>pet-supplies,dog-supplies,dog-walking,mesh</tags>
+    <sku>SKU-RAG-0046</sku>
+    <barcode>8907000000046</barcode>
+    <variant_id>RAG100-046-STD</variant_id>
+    <color>White</color>
+    <size>L</size>
+    <material>Mesh</material>
+    <gender>unisex</gender>
+    <popularity>1411</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-047</product_id>
+    <title>Collapsible Travel Dog Bowl</title>
+    <description>Portable collapsible bowl for water and food while travelling.</description>
+    <url/>
+    <price>249</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>399</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Dog Supplies &gt; Dog Walking</category>
+    <tags>pet-supplies,dog-supplies,dog-walking,silicone</tags>
+    <sku>SKU-RAG-0047</sku>
+    <barcode>8907000000047</barcode>
+    <variant_id>RAG100-047-STD</variant_id>
+    <color>Black</color>
+    <size>S</size>
+    <material>Silicone</material>
+    <gender>unisex</gender>
+    <popularity>141</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-048</product_id>
+    <title>Feather Wand Cat Toy</title>
+    <description>Interactive feather wand toy for supervised play and activity.</description>
+    <url/>
+    <price>2999</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>3099</compare_at_price>
+    <stock_quantity>18</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Cat Supplies &gt; Cat Toys</category>
+    <tags>pet-supplies,cat-supplies,cat-toys,wood</tags>
+    <sku>SKU-RAG-0048</sku>
+    <barcode>8907000000048</barcode>
+    <variant_id>RAG100-048-STD</variant_id>
+    <color>White</color>
+    <size>XL</size>
+    <material>Wood</material>
+    <gender>unisex</gender>
+    <popularity>1110</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-049</product_id>
+    <title>Crinkle Tunnel for Cats</title>
+    <description>Foldable crinkle tunnel that provides a play and hiding space.</description>
+    <url/>
+    <price>799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>999</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Cat Supplies &gt; Cat Toys</category>
+    <tags>pet-supplies,cat-supplies,cat-toys,polyester</tags>
+    <sku>SKU-RAG-0049</sku>
+    <barcode>8907000000049</barcode>
+    <variant_id>RAG100-049-STD</variant_id>
+    <color>White</color>
+    <size>L</size>
+    <material>Polyester</material>
+    <gender>unisex</gender>
+    <popularity>1211</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-050</product_id>
+    <title>Catnip Plush Mouse Set</title>
+    <description>Set of soft mouse toys filled with catnip for play.</description>
+    <url/>
+    <price>199</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>449</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Cat Supplies &gt; Cat Toys</category>
+    <tags>pet-supplies,cat-supplies,cat-toys,plush-fabric</tags>
+    <sku>SKU-RAG-0050</sku>
+    <barcode>8907000000050</barcode>
+    <variant_id>RAG100-050-STD</variant_id>
+    <color>Natural</color>
+    <size>One Size</size>
+    <material>Plush Fabric</material>
+    <gender>unisex</gender>
+    <popularity>4908</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-051</product_id>
+    <title>Covered Cat Litter Tray</title>
+    <description>Covered litter tray designed to help contain scattered litter.</description>
+    <url/>
+    <price>799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>949</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Cat Supplies &gt; Litter Accessories</category>
+    <tags>pet-supplies,cat-supplies,litter-accessories,polypropylene</tags>
+    <sku>SKU-RAG-0051</sku>
+    <barcode>8907000000051</barcode>
+    <variant_id>RAG100-051-STD</variant_id>
+    <color>Green</color>
+    <size>L</size>
+    <material>Polypropylene</material>
+    <gender>unisex</gender>
+    <popularity>1892</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-052</product_id>
+    <title>Litter Scoop with Holder</title>
+    <description>Easy-clean litter scoop supplied with a storage holder.</description>
+    <url/>
+    <price>1499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1699</compare_at_price>
+    <stock_quantity>7</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Cat Supplies &gt; Litter Accessories</category>
+    <tags>pet-supplies,cat-supplies,litter-accessories,plastic</tags>
+    <sku>SKU-RAG-0052</sku>
+    <barcode>8907000000052</barcode>
+    <variant_id>RAG100-052-STD</variant_id>
+    <color>Red</color>
+    <size>XL</size>
+    <material>Plastic</material>
+    <gender>unisex</gender>
+    <popularity>1934</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-053</product_id>
+    <title>Odour Control Litter Mat</title>
+    <description>Textured mat that helps catch loose litter around the tray.</description>
+    <url/>
+    <price>899</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1149</compare_at_price>
+    <stock_quantity>25</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Cat Supplies &gt; Litter Accessories</category>
+    <tags>pet-supplies,cat-supplies,litter-accessories,eva</tags>
+    <sku>SKU-RAG-0053</sku>
+    <barcode>8907000000053</barcode>
+    <variant_id>RAG100-053-STD</variant_id>
+    <color>Blue</color>
+    <size>One Size</size>
+    <material>EVA</material>
+    <gender>unisex</gender>
+    <popularity>502</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-054</product_id>
+    <title>Wooden Bird Perch Set</title>
+    <description>Natural wooden perches in assorted sizes for bird cages.</description>
+    <url/>
+    <price>1999</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>2299</compare_at_price>
+    <stock_quantity>25</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Small Pet Supplies &gt; Bird Accessories</category>
+    <tags>pet-supplies,small-pet-supplies,bird-accessories,wood</tags>
+    <sku>SKU-RAG-0054</sku>
+    <barcode>8907000000054</barcode>
+    <variant_id>RAG100-054-STD</variant_id>
+    <color>Navy</color>
+    <size>One Size</size>
+    <material>Wood</material>
+    <gender>unisex</gender>
+    <popularity>3175</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-055</product_id>
+    <title>Hanging Bird Feeder</title>
+    <description>Compact hanging feeder for everyday bird feeding.</description>
+    <url/>
+    <price>2999</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>3499</compare_at_price>
+    <stock_quantity>10</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Small Pet Supplies &gt; Bird Accessories</category>
+    <tags>pet-supplies,small-pet-supplies,bird-accessories,acrylic</tags>
+    <sku>SKU-RAG-0055</sku>
+    <barcode>8907000000055</barcode>
+    <variant_id>RAG100-055-STD</variant_id>
+    <color>Natural</color>
+    <size>XL</size>
+    <material>Acrylic</material>
+    <gender>unisex</gender>
+    <popularity>1135</popularity>
+    <featured>yes</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-056</product_id>
+    <title>Bird Bath Attachment</title>
+    <description>Easy-fit bath attachment for compatible bird cages.</description>
+    <url/>
+    <price>449</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>699</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Small Pet Supplies &gt; Bird Accessories</category>
+    <tags>pet-supplies,small-pet-supplies,bird-accessories,plastic</tags>
+    <sku>SKU-RAG-0056</sku>
+    <barcode>8907000000056</barcode>
+    <variant_id>RAG100-056-STD</variant_id>
+    <color>Green</color>
+    <size>S</size>
+    <material>Plastic</material>
+    <gender>unisex</gender>
+    <popularity>381</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-057</product_id>
+    <title>Small Animal Hideout House</title>
+    <description>Cozy hideout house for rabbits and other small pets.</description>
+    <url/>
+    <price>699</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>899</compare_at_price>
+    <stock_quantity>4</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Small Pet Supplies &gt; Rabbit &amp; Small Animal</category>
+    <tags>pet-supplies,small-pet-supplies,rabbit-small-animal,untreated-wood</tags>
+    <sku>SKU-RAG-0057</sku>
+    <barcode>8907000000057</barcode>
+    <variant_id>RAG100-057-STD</variant_id>
+    <color>Red</color>
+    <size>M</size>
+    <material>Untreated Wood</material>
+    <gender>unisex</gender>
+    <popularity>1496</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-058</product_id>
+    <title>Hay Feeding Rack</title>
+    <description>Simple hay rack that keeps feeding areas organised.</description>
+    <url/>
+    <price>499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>999</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Small Pet Supplies &gt; Rabbit &amp; Small Animal</category>
+    <tags>pet-supplies,small-pet-supplies,rabbit-small-animal,metal</tags>
+    <sku>SKU-RAG-0058</sku>
+    <barcode>8907000000058</barcode>
+    <variant_id>RAG100-058-STD</variant_id>
+    <color>Green</color>
+    <size>M</size>
+    <material>Metal</material>
+    <gender>unisex</gender>
+    <popularity>1849</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-059</product_id>
+    <title>Small Pet Exercise Tunnel</title>
+    <description>Flexible play tunnel for supervised small-animal activity.</description>
+    <url/>
+    <price>299</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>399</compare_at_price>
+    <stock_quantity>2</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Small Pet Supplies &gt; Rabbit &amp; Small Animal</category>
+    <tags>pet-supplies,small-pet-supplies,rabbit-small-animal,fabric</tags>
+    <sku>SKU-RAG-0059</sku>
+    <barcode>8907000000059</barcode>
+    <variant_id>RAG100-059-STD</variant_id>
+    <color>Orange</color>
+    <size>One Size</size>
+    <material>Fabric</material>
+    <gender>unisex</gender>
+    <popularity>233</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-060</product_id>
+    <title>Ceramic Small Pet Bowl</title>
+    <description>Stable ceramic food bowl for small pets.</description>
+    <url/>
+    <price>799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1049</compare_at_price>
+    <stock_quantity>18</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PawHarbor</brand>
+    <category>Pet Supplies &gt; Small Pet Supplies &gt; Rabbit &amp; Small Animal</category>
+    <tags>pet-supplies,small-pet-supplies,rabbit-small-animal,ceramic</tags>
+    <sku>SKU-RAG-0060</sku>
+    <barcode>8907000000060</barcode>
+    <variant_id>RAG100-060-STD</variant_id>
+    <color>Navy</color>
+    <size>S</size>
+    <material>Ceramic</material>
+    <gender>unisex</gender>
+    <popularity>4575</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-061</product_id>
+    <title>Universal Car Seat Organiser</title>
+    <description>Seat-back organiser with pockets for keeping travel essentials tidy.</description>
+    <url/>
+    <price>999</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1249</compare_at_price>
+    <stock_quantity>12</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Accessories &gt; Interior Accessories</category>
+    <tags>automotive,car-accessories,interior-accessories,polyester</tags>
+    <sku>SKU-RAG-0061</sku>
+    <barcode>8907000000061</barcode>
+    <variant_id>RAG100-061-STD</variant_id>
+    <color>Black</color>
+    <size>S</size>
+    <material>Polyester</material>
+    <gender>unisex</gender>
+    <popularity>1809</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-062</product_id>
+    <title>Dashboard Anti-Slip Mat</title>
+    <description>Non-slip dashboard mat for holding small everyday items.</description>
+    <url/>
+    <price>349</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>549</compare_at_price>
+    <stock_quantity>2</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Accessories &gt; Interior Accessories</category>
+    <tags>automotive,car-accessories,interior-accessories,silicone</tags>
+    <sku>SKU-RAG-0062</sku>
+    <barcode>8907000000062</barcode>
+    <variant_id>RAG100-062-STD</variant_id>
+    <color>Red</color>
+    <size>XL</size>
+    <material>Silicone</material>
+    <gender>unisex</gender>
+    <popularity>874</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-063</product_id>
+    <title>Foldable Car Sun Shade</title>
+    <description>Foldable windshield sun shade for parked vehicles.</description>
+    <url/>
+    <price>2499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>2799</compare_at_price>
+    <stock_quantity>4</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Accessories &gt; Interior Accessories</category>
+    <tags>automotive,car-accessories,interior-accessories,polyester</tags>
+    <sku>SKU-RAG-0063</sku>
+    <barcode>8907000000063</barcode>
+    <variant_id>RAG100-063-STD</variant_id>
+    <color>Natural</color>
+    <size>S</size>
+    <material>Polyester</material>
+    <gender>unisex</gender>
+    <popularity>4987</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-064</product_id>
+    <title>Car Neck Support Cushion</title>
+    <description>Soft neck support cushion designed for added comfort during drives.</description>
+    <url/>
+    <price>449</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>949</compare_at_price>
+    <stock_quantity>25</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Accessories &gt; Interior Accessories</category>
+    <tags>automotive,car-accessories,interior-accessories,memory-foam</tags>
+    <sku>SKU-RAG-0064</sku>
+    <barcode>8907000000064</barcode>
+    <variant_id>RAG100-064-STD</variant_id>
+    <color>White</color>
+    <size>L</size>
+    <material>Memory Foam</material>
+    <gender>unisex</gender>
+    <popularity>4232</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-065</product_id>
+    <title>Microfibre Car Cleaning Mitt</title>
+    <description>Soft microfibre mitt for washing vehicle exterior surfaces.</description>
+    <url/>
+    <price>3499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>3899</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Accessories &gt; Exterior Accessories</category>
+    <tags>automotive,car-accessories,exterior-accessories,microfibre</tags>
+    <sku>SKU-RAG-0065</sku>
+    <barcode>8907000000065</barcode>
+    <variant_id>RAG100-065-STD</variant_id>
+    <color>Navy</color>
+    <size>One Size</size>
+    <material>Microfibre</material>
+    <gender>unisex</gender>
+    <popularity>3385</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-066</product_id>
+    <title>Universal Mud Flap Set</title>
+    <description>Flexible mud flap set designed for compatible passenger vehicles.</description>
+    <url/>
+    <price>899</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1149</compare_at_price>
+    <stock_quantity>18</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Accessories &gt; Exterior Accessories</category>
+    <tags>automotive,car-accessories,exterior-accessories,rubber</tags>
+    <sku>SKU-RAG-0066</sku>
+    <barcode>8907000000066</barcode>
+    <variant_id>RAG100-066-STD</variant_id>
+    <color>White</color>
+    <size>M</size>
+    <material>Rubber</material>
+    <gender>unisex</gender>
+    <popularity>136</popularity>
+    <featured>yes</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-067</product_id>
+    <title>Car Body Cover</title>
+    <description>Protective vehicle cover for indoor and outdoor parking.</description>
+    <url/>
+    <price>1499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1999</compare_at_price>
+    <stock_quantity>18</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Accessories &gt; Exterior Accessories</category>
+    <tags>automotive,car-accessories,exterior-accessories,polyester</tags>
+    <sku>SKU-RAG-0067</sku>
+    <barcode>8907000000067</barcode>
+    <variant_id>RAG100-067-STD</variant_id>
+    <color>Navy</color>
+    <size>One Size</size>
+    <material>Polyester</material>
+    <gender>unisex</gender>
+    <popularity>2740</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-068</product_id>
+    <title>Full HD Dashboard Camera</title>
+    <description>Compact full HD dash camera for recording journeys.</description>
+    <url/>
+    <price>1199</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1599</compare_at_price>
+    <stock_quantity>25</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Vehicle Electronics &gt; Dash Cameras</category>
+    <tags>automotive,vehicle-electronics,dash-cameras,abs</tags>
+    <sku>SKU-RAG-0068</sku>
+    <barcode>8907000000068</barcode>
+    <variant_id>RAG100-068-STD</variant_id>
+    <color>Navy</color>
+    <size>M</size>
+    <material>ABS</material>
+    <gender>unisex</gender>
+    <popularity>1466</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-069</product_id>
+    <title>Dual Lens Car Camera</title>
+    <description>Dual lens vehicle camera for front and cabin recording.</description>
+    <url/>
+    <price>1499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1999</compare_at_price>
+    <stock_quantity>4</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Vehicle Electronics &gt; Dash Cameras</category>
+    <tags>automotive,vehicle-electronics,dash-cameras,abs</tags>
+    <sku>SKU-RAG-0069</sku>
+    <barcode>8907000000069</barcode>
+    <variant_id>RAG100-069-STD</variant_id>
+    <color>Grey</color>
+    <size>XL</size>
+    <material>ABS</material>
+    <gender>unisex</gender>
+    <popularity>4811</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-070</product_id>
+    <title>Compact Dash Cam Memory Kit</title>
+    <description>Memory card and adapter kit for compatible dashboard cameras.</description>
+    <url/>
+    <price>699</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>849</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Vehicle Electronics &gt; Dash Cameras</category>
+    <tags>automotive,vehicle-electronics,dash-cameras,electronics</tags>
+    <sku>SKU-RAG-0070</sku>
+    <barcode>8907000000070</barcode>
+    <variant_id>RAG100-070-STD</variant_id>
+    <color>Brown</color>
+    <size>One Size</size>
+    <material>Electronics</material>
+    <gender>unisex</gender>
+    <popularity>279</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-071</product_id>
+    <title>Dual USB Car Charger</title>
+    <description>Compact car charger with two USB charging ports.</description>
+    <url/>
+    <price>1199</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1349</compare_at_price>
+    <stock_quantity>30</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Vehicle Electronics &gt; Charging &amp; Power</category>
+    <tags>automotive,vehicle-electronics,charging-power,abs</tags>
+    <sku>SKU-RAG-0071</sku>
+    <barcode>8907000000071</barcode>
+    <variant_id>RAG100-071-STD</variant_id>
+    <color>Blue</color>
+    <size>M</size>
+    <material>ABS</material>
+    <gender>unisex</gender>
+    <popularity>2732</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-072</product_id>
+    <title>12V Tyre Inflator</title>
+    <description>Portable 12V tyre inflator with pressure gauge for roadside use.</description>
+    <url/>
+    <price>249</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>649</compare_at_price>
+    <stock_quantity>30</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Vehicle Electronics &gt; Charging &amp; Power</category>
+    <tags>automotive,vehicle-electronics,charging-power,metal</tags>
+    <sku>SKU-RAG-0072</sku>
+    <barcode>8907000000072</barcode>
+    <variant_id>RAG100-072-STD</variant_id>
+    <color>Black</color>
+    <size>M</size>
+    <material>Metal</material>
+    <gender>unisex</gender>
+    <popularity>2296</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-073</product_id>
+    <title>Jump Starter Power Pack</title>
+    <description>Portable jump starter power pack for compatible vehicle batteries.</description>
+    <url/>
+    <price>599</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>849</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Vehicle Electronics &gt; Charging &amp; Power</category>
+    <tags>automotive,vehicle-electronics,charging-power,lithium</tags>
+    <sku>SKU-RAG-0073</sku>
+    <barcode>8907000000073</barcode>
+    <variant_id>RAG100-073-STD</variant_id>
+    <color>White</color>
+    <size>L</size>
+    <material>Lithium</material>
+    <gender>unisex</gender>
+    <popularity>1933</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-074</product_id>
+    <title>pH Neutral Car Shampoo</title>
+    <description>Concentrated pH-neutral shampoo for routine vehicle washing.</description>
+    <url/>
+    <price>349</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>749</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Care &gt; Cleaning Products</category>
+    <tags>automotive,car-care,cleaning-products,cleaning-formula</tags>
+    <sku>SKU-RAG-0074</sku>
+    <barcode>8907000000074</barcode>
+    <variant_id>RAG100-074-STD</variant_id>
+    <color>Red</color>
+    <size>L</size>
+    <material>Cleaning Formula</material>
+    <gender>unisex</gender>
+    <popularity>2656</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-075</product_id>
+    <title>Interior Detail Cleaner</title>
+    <description>Interior surface cleaner for dashboards and vehicle trim.</description>
+    <url/>
+    <price>199</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>449</compare_at_price>
+    <stock_quantity>25</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Care &gt; Cleaning Products</category>
+    <tags>automotive,car-care,cleaning-products,cleaning-formula</tags>
+    <sku>SKU-RAG-0075</sku>
+    <barcode>8907000000075</barcode>
+    <variant_id>RAG100-075-STD</variant_id>
+    <color>Green</color>
+    <size>S</size>
+    <material>Cleaning Formula</material>
+    <gender>unisex</gender>
+    <popularity>1728</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-076</product_id>
+    <title>Glass Cleaning Spray</title>
+    <description>Streak-reducing glass cleaner for vehicle windows and mirrors.</description>
+    <url/>
+    <price>2499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>2999</compare_at_price>
+    <stock_quantity>60</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Care &gt; Cleaning Products</category>
+    <tags>automotive,car-care,cleaning-products,cleaning-formula</tags>
+    <sku>SKU-RAG-0076</sku>
+    <barcode>8907000000076</barcode>
+    <variant_id>RAG100-076-STD</variant_id>
+    <color>Navy</color>
+    <size>M</size>
+    <material>Cleaning Formula</material>
+    <gender>unisex</gender>
+    <popularity>2759</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-077</product_id>
+    <title>Microfibre Drying Towel</title>
+    <description>Absorbent microfibre towel for drying vehicle surfaces after washing.</description>
+    <url/>
+    <price>1499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1649</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Care &gt; Cleaning Products</category>
+    <tags>automotive,car-care,cleaning-products,microfibre</tags>
+    <sku>SKU-RAG-0077</sku>
+    <barcode>8907000000077</barcode>
+    <variant_id>RAG100-077-STD</variant_id>
+    <color>Natural</color>
+    <size>S</size>
+    <material>Microfibre</material>
+    <gender>unisex</gender>
+    <popularity>1405</popularity>
+    <featured>yes</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-078</product_id>
+    <title>Tyre Pressure Gauge</title>
+    <description>Portable tyre pressure gauge for routine pressure checks.</description>
+    <url/>
+    <price>299</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>599</compare_at_price>
+    <stock_quantity>25</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Care &gt; Maintenance Tools</category>
+    <tags>automotive,car-care,maintenance-tools,metal</tags>
+    <sku>SKU-RAG-0078</sku>
+    <barcode>8907000000078</barcode>
+    <variant_id>RAG100-078-STD</variant_id>
+    <color>Green</color>
+    <size>L</size>
+    <material>Metal</material>
+    <gender>unisex</gender>
+    <popularity>2026</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-079</product_id>
+    <title>Emergency Roadside Tool Kit</title>
+    <description>Compact roadside tool kit for basic vehicle emergencies.</description>
+    <url/>
+    <price>999</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1249</compare_at_price>
+    <stock_quantity>12</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Care &gt; Maintenance Tools</category>
+    <tags>automotive,car-care,maintenance-tools,steel</tags>
+    <sku>SKU-RAG-0079</sku>
+    <barcode>8907000000079</barcode>
+    <variant_id>RAG100-079-STD</variant_id>
+    <color>Grey</color>
+    <size>M</size>
+    <material>Steel</material>
+    <gender>unisex</gender>
+    <popularity>4503</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-080</product_id>
+    <title>Battery Terminal Brush</title>
+    <description>Small cleaning brush for vehicle battery terminals.</description>
+    <url/>
+    <price>699</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>949</compare_at_price>
+    <stock_quantity>7</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>RoadMate</brand>
+    <category>Automotive &gt; Car Care &gt; Maintenance Tools</category>
+    <tags>automotive,car-care,maintenance-tools,metal</tags>
+    <sku>SKU-RAG-0080</sku>
+    <barcode>8907000000080</barcode>
+    <variant_id>RAG100-080-STD</variant_id>
+    <color>Green</color>
+    <size>XL</size>
+    <material>Metal</material>
+    <gender>unisex</gender>
+    <popularity>1912</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-081</product_id>
+    <title>The Lanterns of Grey Harbour</title>
+    <description>A fictional mystery novel set in a quiet coastal town.</description>
+    <url/>
+    <price>2499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>2599</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Books &gt; Fiction</category>
+    <tags>books-stationery,books,fiction,paperback</tags>
+    <sku>SKU-RAG-0081</sku>
+    <barcode>8907000000081</barcode>
+    <variant_id>RAG100-081-STD</variant_id>
+    <color>Brown</color>
+    <size>S</size>
+    <material>Paperback</material>
+    <gender>unisex</gender>
+    <popularity>1171</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-082</product_id>
+    <title>The Mapmaker's Last Journey</title>
+    <description>An adventure story following a cartographer across unknown lands.</description>
+    <url/>
+    <price>1299</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1499</compare_at_price>
+    <stock_quantity>18</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Books &gt; Fiction</category>
+    <tags>books-stationery,books,fiction,paperback</tags>
+    <sku>SKU-RAG-0082</sku>
+    <barcode>8907000000082</barcode>
+    <variant_id>RAG100-082-STD</variant_id>
+    <color>Blue</color>
+    <size>L</size>
+    <material>Paperback</material>
+    <gender>unisex</gender>
+    <popularity>717</popularity>
+    <featured>no</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-083</product_id>
+    <title>A Season of Small Miracles</title>
+    <description>A contemporary literary story about family, friendship and change.</description>
+    <url/>
+    <price>249</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>649</compare_at_price>
+    <stock_quantity>2</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Books &gt; Fiction</category>
+    <tags>books-stationery,books,fiction,paperback</tags>
+    <sku>SKU-RAG-0083</sku>
+    <barcode>8907000000083</barcode>
+    <variant_id>RAG100-083-STD</variant_id>
+    <color>White</color>
+    <size>M</size>
+    <material>Paperback</material>
+    <gender>unisex</gender>
+    <popularity>319</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-084</product_id>
+    <title>Midnight at Cedar House</title>
+    <description>A suspense novel centred on an old house and its secrets.</description>
+    <url/>
+    <price>799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>899</compare_at_price>
+    <stock_quantity>18</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Books &gt; Fiction</category>
+    <tags>books-stationery,books,fiction,paperback</tags>
+    <sku>SKU-RAG-0084</sku>
+    <barcode>8907000000084</barcode>
+    <variant_id>RAG100-084-STD</variant_id>
+    <color>Natural</color>
+    <size>S</size>
+    <material>Paperback</material>
+    <gender>unisex</gender>
+    <popularity>223</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-085</product_id>
+    <title>Everyday Habits for Better Focus</title>
+    <description>A practical guide to building routines and improving daily focus.</description>
+    <url/>
+    <price>1799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>2099</compare_at_price>
+    <stock_quantity>12</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Books &gt; Non-Fiction</category>
+    <tags>books-stationery,books,non-fiction,paperback</tags>
+    <sku>SKU-RAG-0085</sku>
+    <barcode>8907000000085</barcode>
+    <variant_id>RAG100-085-STD</variant_id>
+    <color>Navy</color>
+    <size>M</size>
+    <material>Paperback</material>
+    <gender>unisex</gender>
+    <popularity>3815</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-086</product_id>
+    <title>A Beginner's Guide to Astronomy</title>
+    <description>An accessible introduction to stars, planets and observing the night sky.</description>
+    <url/>
+    <price>399</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>899</compare_at_price>
+    <stock_quantity>2</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Books &gt; Non-Fiction</category>
+    <tags>books-stationery,books,non-fiction,paperback</tags>
+    <sku>SKU-RAG-0086</sku>
+    <barcode>8907000000086</barcode>
+    <variant_id>RAG100-086-STD</variant_id>
+    <color>Black</color>
+    <size>M</size>
+    <material>Paperback</material>
+    <gender>unisex</gender>
+    <popularity>2721</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-087</product_id>
+    <title>The Art of Urban Gardening</title>
+    <description>A practical book about growing plants in small urban spaces.</description>
+    <url/>
+    <price>599</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>899</compare_at_price>
+    <stock_quantity>4</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Books &gt; Non-Fiction</category>
+    <tags>books-stationery,books,non-fiction,paperback</tags>
+    <sku>SKU-RAG-0087</sku>
+    <barcode>8907000000087</barcode>
+    <variant_id>RAG100-087-STD</variant_id>
+    <color>White</color>
+    <size>L</size>
+    <material>Paperback</material>
+    <gender>unisex</gender>
+    <popularity>4207</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-088</product_id>
+    <title>Smooth Flow Gel Pen Pack</title>
+    <description>Pack of smooth-writing gel pens for notes and everyday writing.</description>
+    <url/>
+    <price>699</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>899</compare_at_price>
+    <stock_quantity>18</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Writing Supplies &gt; Pens &amp; Pencils</category>
+    <tags>books-stationery,writing-supplies,pens-pencils,plastic</tags>
+    <sku>SKU-RAG-0088</sku>
+    <barcode>8907000000088</barcode>
+    <variant_id>RAG100-088-STD</variant_id>
+    <color>White</color>
+    <size>One Size</size>
+    <material>Plastic</material>
+    <gender>unisex</gender>
+    <popularity>1196</popularity>
+    <featured>yes</featured>
+    <attr_fit>Not Applicable</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-089</product_id>
+    <title>HB Graphite Pencil Set</title>
+    <description>Set of HB graphite pencils for writing, drawing and sketching.</description>
+    <url/>
+    <price>899</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>999</compare_at_price>
+    <stock_quantity>12</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Writing Supplies &gt; Pens &amp; Pencils</category>
+    <tags>books-stationery,writing-supplies,pens-pencils,wood</tags>
+    <sku>SKU-RAG-0089</sku>
+    <barcode>8907000000089</barcode>
+    <variant_id>RAG100-089-STD</variant_id>
+    <color>White</color>
+    <size>M</size>
+    <material>Wood</material>
+    <gender>unisex</gender>
+    <popularity>4869</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-090</product_id>
+    <title>Fine Tip Marker Set</title>
+    <description>Assorted fine tip markers for highlighting and detailed notes.</description>
+    <url/>
+    <price>799</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1299</compare_at_price>
+    <stock_quantity>60</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Writing Supplies &gt; Pens &amp; Pencils</category>
+    <tags>books-stationery,writing-supplies,pens-pencils,plastic</tags>
+    <sku>SKU-RAG-0090</sku>
+    <barcode>8907000000090</barcode>
+    <variant_id>RAG100-090-STD</variant_id>
+    <color>Blue</color>
+    <size>One Size</size>
+    <material>Plastic</material>
+    <gender>unisex</gender>
+    <popularity>3988</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-091</product_id>
+    <title>Hardcover Ruled Notebook</title>
+    <description>Hardcover ruled notebook for class notes and daily writing.</description>
+    <url/>
+    <price>1299</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1549</compare_at_price>
+    <stock_quantity>7</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Writing Supplies &gt; Notebooks &amp; Journals</category>
+    <tags>books-stationery,writing-supplies,notebooks-journals,paper</tags>
+    <sku>SKU-RAG-0091</sku>
+    <barcode>8907000000091</barcode>
+    <variant_id>RAG100-091-STD</variant_id>
+    <color>Black</color>
+    <size>M</size>
+    <material>Paper</material>
+    <gender>unisex</gender>
+    <popularity>4080</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-092</product_id>
+    <title>Dotted Bullet Journal</title>
+    <description>Dotted journal for planning, journaling and creative layouts.</description>
+    <url/>
+    <price>1199</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1349</compare_at_price>
+    <stock_quantity>10</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Writing Supplies &gt; Notebooks &amp; Journals</category>
+    <tags>books-stationery,writing-supplies,notebooks-journals,paper</tags>
+    <sku>SKU-RAG-0092</sku>
+    <barcode>8907000000092</barcode>
+    <variant_id>RAG100-092-STD</variant_id>
+    <color>Blue</color>
+    <size>L</size>
+    <material>Paper</material>
+    <gender>unisex</gender>
+    <popularity>3233</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-093</product_id>
+    <title>Pocket Memo Notebook Set</title>
+    <description>Set of compact memo notebooks for quick notes on the go.</description>
+    <url/>
+    <price>1299</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1599</compare_at_price>
+    <stock_quantity>4</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Writing Supplies &gt; Notebooks &amp; Journals</category>
+    <tags>books-stationery,writing-supplies,notebooks-journals,paper</tags>
+    <sku>SKU-RAG-0093</sku>
+    <barcode>8907000000093</barcode>
+    <variant_id>RAG100-093-STD</variant_id>
+    <color>White</color>
+    <size>One Size</size>
+    <material>Paper</material>
+    <gender>unisex</gender>
+    <popularity>4699</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-094</product_id>
+    <title>Recycled Paper Sketchbook</title>
+    <description>Sketchbook made with recycled paper for drawing and practice.</description>
+    <url/>
+    <price>699</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>799</compare_at_price>
+    <stock_quantity>0</stock_quantity>
+    <in_stock>no</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Writing Supplies &gt; Notebooks &amp; Journals</category>
+    <tags>books-stationery,writing-supplies,notebooks-journals,recycled-paper</tags>
+    <sku>SKU-RAG-0094</sku>
+    <barcode>8907000000094</barcode>
+    <variant_id>RAG100-094-STD</variant_id>
+    <color>Natural</color>
+    <size>One Size</size>
+    <material>Recycled Paper</material>
+    <gender>unisex</gender>
+    <popularity>1420</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-095</product_id>
+    <title>Mesh Desk Pen Holder</title>
+    <description>Mesh pen holder that keeps writing tools organised on a desk.</description>
+    <url/>
+    <price>399</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>599</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Office &amp; School Supplies &gt; Desk Organisers</category>
+    <tags>books-stationery,office-school-supplies,desk-organisers,steel-mesh</tags>
+    <sku>SKU-RAG-0095</sku>
+    <barcode>8907000000095</barcode>
+    <variant_id>RAG100-095-STD</variant_id>
+    <color>Navy</color>
+    <size>L</size>
+    <material>Steel Mesh</material>
+    <gender>unisex</gender>
+    <popularity>3925</popularity>
+    <featured>no</featured>
+    <attr_fit>Regular</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-096</product_id>
+    <title>Stackable Document Tray</title>
+    <description>Stackable desk tray for organising papers and documents.</description>
+    <url/>
+    <price>599</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>799</compare_at_price>
+    <stock_quantity>10</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Office &amp; School Supplies &gt; Desk Organisers</category>
+    <tags>books-stationery,office-school-supplies,desk-organisers,plastic</tags>
+    <sku>SKU-RAG-0096</sku>
+    <barcode>8907000000096</barcode>
+    <variant_id>RAG100-096-STD</variant_id>
+    <color>Red</color>
+    <size>S</size>
+    <material>Plastic</material>
+    <gender>unisex</gender>
+    <popularity>1408</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-097</product_id>
+    <title>Wooden Desktop File Sorter</title>
+    <description>Desktop file sorter with compartments for folders and paperwork.</description>
+    <url/>
+    <price>1299</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>1599</compare_at_price>
+    <stock_quantity>60</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Office &amp; School Supplies &gt; Desk Organisers</category>
+    <tags>books-stationery,office-school-supplies,desk-organisers,wood</tags>
+    <sku>SKU-RAG-0097</sku>
+    <barcode>8907000000097</barcode>
+    <variant_id>RAG100-097-STD</variant_id>
+    <color>White</color>
+    <size>L</size>
+    <material>Wood</material>
+    <gender>unisex</gender>
+    <popularity>1626</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-098</product_id>
+    <title>Geometry Box Set</title>
+    <description>Student geometry set with essential mathematical drawing tools.</description>
+    <url/>
+    <price>2499</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>2649</compare_at_price>
+    <stock_quantity>25</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Office &amp; School Supplies &gt; School Essentials</category>
+    <tags>books-stationery,office-school-supplies,school-essentials,plastic</tags>
+    <sku>SKU-RAG-0098</sku>
+    <barcode>8907000000098</barcode>
+    <variant_id>RAG100-098-STD</variant_id>
+    <color>Red</color>
+    <size>M</size>
+    <material>Plastic</material>
+    <gender>unisex</gender>
+    <popularity>2844</popularity>
+    <featured>no</featured>
+    <attr_fit>Relaxed</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-099</product_id>
+    <title>Reusable Study Flashcards</title>
+    <description>Blank reusable flashcards for revision and study practice.</description>
+    <url/>
+    <price>599</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>749</compare_at_price>
+    <stock_quantity>30</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Office &amp; School Supplies &gt; School Essentials</category>
+    <tags>books-stationery,office-school-supplies,school-essentials,card-paper</tags>
+    <sku>SKU-RAG-0099</sku>
+    <barcode>8907000000099</barcode>
+    <variant_id>RAG100-099-STD</variant_id>
+    <color>Green</color>
+    <size>M</size>
+    <material>Card Paper</material>
+    <gender>unisex</gender>
+    <popularity>1345</popularity>
+    <featured>yes</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+  <product>
+    <product_id>RAG100-100</product_id>
+    <title>Watercolour Painting Set</title>
+    <description>Beginner watercolour set with assorted colours and a brush.</description>
+    <url/>
+    <price>699</price>
+    <currency>INR</currency>
+    <image_url/>
+    <additional_image_urls/>
+    <compare_at_price>849</compare_at_price>
+    <stock_quantity>45</stock_quantity>
+    <in_stock>yes</in_stock>
+    <status>visible</status>
+    <brand>PaperNest</brand>
+    <category>Books &amp; Stationery &gt; Office &amp; School Supplies &gt; School Essentials</category>
+    <tags>books-stationery,office-school-supplies,school-essentials,watercolour</tags>
+    <sku>SKU-RAG-0100</sku>
+    <barcode>8907000000100</barcode>
+    <variant_id>RAG100-100-STD</variant_id>
+    <color>Grey</color>
+    <size>M</size>
+    <material>Watercolour</material>
+    <gender>unisex</gender>
+    <popularity>825</popularity>
+    <featured>no</featured>
+    <attr_fit>Slim</attr_fit>
+  </product>
+</products>
